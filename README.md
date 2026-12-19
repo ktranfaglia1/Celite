@@ -104,3 +104,7 @@ There is no build step and nothing to install.
 | [Dustin O'Brien](https://github.com/Omniladder) | Back-end developer |
 
 The project was supported and directed by **Dr. Michael Bardzell**, Salisbury University.
+
+## License
+
+[MIT](LICENSE)
